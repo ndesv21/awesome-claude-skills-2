@@ -304,6 +304,7 @@ Skills that ship with Claude Code or are maintained by Anthropic.
 
 - [blog-post](https://github.com/anthropics/skills) - Writes technical blog posts with code examples, diagrams, SEO metadata, and proper markdown formatting.
 - [social-media](https://github.com/anthropics/skills) - Creates social media content for developer audiences with proper formatting for Twitter, LinkedIn, and Dev.to.
+- [socialclaw](https://github.com/ndesv21/socialclaw) - Social media scheduling and publishing for AI agents across X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, and Pinterest. One workspace API key for campaigns, media upload, analytics, and draft publishing. Install: `npx skills add ndesv21/socialclaw`
 - [newsletter-writer](https://github.com/anthropics/skills) - Drafts developer newsletter editions with curated links, summaries, and editorial commentary.
 - [presentation-builder](https://github.com/anthropics/skills) - Creates slide decks in Markdown, reveal.js, or PPTX format with speaker notes and visual structure.
 
